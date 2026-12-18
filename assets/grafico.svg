@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="system-ui,sans-serif">
+<rect width="960" height="420" fill="#120a02"/>
+<text x="40" y="48" font-size="26" font-weight="700" fill="#f8fafc">ARA 2059 — Energy mix ribbons</text>
+<text x="40" y="84" font-size="16" fill="#e2e8f0">Solar Belt 2040 · clean 90% · score 83.4</text>
+<rect x="40.0" y="94" width="457.6" height="26" rx="7" fill="#f59e0b"/>
+<rect x="500.6" y="94" width="176.0" height="26" rx="7" fill="#38bdf8"/>
+<rect x="679.6" y="94" width="88.0" height="26" rx="7" fill="#34d399"/>
+<rect x="770.6" y="94" width="70.4" height="26" rx="7" fill="#a78bfa"/>
+<rect x="844.0" y="94" width="88.0" height="26" rx="7" fill="#64748b"/>
+<text x="40" y="156" font-size="16" fill="#e2e8f0">Wind Corridor 2040 · clean 90% · score 82.8</text>
+<rect x="40.0" y="166" width="140.8" height="26" rx="7" fill="#f59e0b"/>
+<rect x="183.8" y="166" width="475.2" height="26" rx="7" fill="#38bdf8"/>
+<rect x="662.0" y="166" width="123.2" height="26" rx="7" fill="#34d399"/>
+<rect x="788.2" y="166" width="52.8" height="26" rx="7" fill="#a78bfa"/>
+<rect x="844.0" y="166" width="88.0" height="26" rx="7" fill="#64748b"/>
+<text x="40" y="228" font-size="16" fill="#e2e8f0">Coastal Grid 2030 · clean 78% · score 56.5</text>
+<rect x="40.0" y="238" width="264.0" height="26" rx="7" fill="#f59e0b"/>
+<rect x="307.0" y="238" width="228.8" height="26" rx="7" fill="#38bdf8"/>
+<rect x="538.8" y="238" width="140.8" height="26" rx="7" fill="#34d399"/>
+<rect x="682.6" y="238" width="52.8" height="26" rx="7" fill="#a78bfa"/>
+<rect x="738.4" y="238" width="193.6" height="26" rx="7" fill="#64748b"/>
+<text x="40" y="300" font-size="16" fill="#e2e8f0">Legacy Mix 2026 · clean 40% · score 25.4</text>
+<rect x="40.0" y="310" width="52.8" height="26" rx="7" fill="#f59e0b"/>
+<rect x="95.8" y="310" width="70.4" height="26" rx="7" fill="#38bdf8"/>
+<rect x="169.2" y="310" width="193.6" height="26" rx="7" fill="#34d399"/>
+<rect x="365.8" y="310" width="35.2" height="26" rx="7" fill="#a78bfa"/>
+<rect x="404.0" y="310" width="528.0" height="26" rx="7" fill="#64748b"/>
+<rect x="40" y="384" width="16" height="16" rx="4" fill="#f59e0b"/><text x="62" y="397" font-size="14" fill="#cbd5e1">solar</text>
+<rect x="190" y="384" width="16" height="16" rx="4" fill="#38bdf8"/><text x="212" y="397" font-size="14" fill="#cbd5e1">wind</text>
+<rect x="340" y="384" width="16" height="16" rx="4" fill="#34d399"/><text x="362" y="397" font-size="14" fill="#cbd5e1">hydro</text>
+<rect x="490" y="384" width="16" height="16" rx="4" fill="#a78bfa"/><text x="512" y="397" font-size="14" fill="#cbd5e1">other clean</text>
+<rect x="640" y="384" width="16" height="16" rx="4" fill="#64748b"/><text x="662" y="397" font-size="14" fill="#cbd5e1">fossil</text>
+</svg>
