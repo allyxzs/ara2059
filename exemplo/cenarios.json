@@ -1,0 +1,48 @@
+{
+  "scenarios": [
+    {
+      "name": "Coastal Grid 2030",
+      "demand_twh": 120,
+      "solar_pct": 30,
+      "wind_pct": 26,
+      "hydro_pct": 16,
+      "other_clean_pct": 6,
+      "fossil_pct": 22,
+      "storage_gwh": 45,
+      "efficiency_pct": 10
+    },
+    {
+      "name": "Solar Belt 2040",
+      "demand_twh": 150,
+      "solar_pct": 52,
+      "wind_pct": 20,
+      "hydro_pct": 10,
+      "other_clean_pct": 8,
+      "fossil_pct": 10,
+      "storage_gwh": 140,
+      "efficiency_pct": 18
+    },
+    {
+      "name": "Wind Corridor 2040",
+      "demand_twh": 140,
+      "solar_pct": 16,
+      "wind_pct": 54,
+      "hydro_pct": 14,
+      "other_clean_pct": 6,
+      "fossil_pct": 10,
+      "storage_gwh": 200,
+      "efficiency_pct": 15
+    },
+    {
+      "name": "Legacy Mix 2026",
+      "demand_twh": 110,
+      "solar_pct": 6,
+      "wind_pct": 8,
+      "hydro_pct": 22,
+      "other_clean_pct": 4,
+      "fossil_pct": 60,
+      "storage_gwh": 8,
+      "efficiency_pct": 2
+    }
+  ]
+}
